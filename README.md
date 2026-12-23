@@ -1,6 +1,6 @@
 # Hi, I'm Akash 👋
 
-**Web developer, SEO specialist and founder of [Awalit](https://awalit.com)**
+**Web developer and SEO specialist**
 
 I build websites that get found and convert.
 
